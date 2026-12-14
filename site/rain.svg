@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke="#142c48" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="drop" d="M0 0l-6 13"/>
+    <g id="splash" stroke-width="2.5">
+      <path d="M0 0l-4-6m11 4 2-8m5 12 5-4"/>
+    </g>
+    <path id="star" d="M0-9Q1-1 7 0 1 1 0 9-1 1-7 0-1-1 0-9Z" fill="#ffcc42" stroke-width="1.8"/>
+  </defs>
+  <g fill="#dceafa" stroke="none">
+    <path d="M60 338Q-12 317 145 304Q202 300 370 307Q468 309 458 325Q454 334 399 336Q475 359 310 361Q252 374 121 360Q42 350 119 342Z"/>
+    <ellipse cx="58" cy="356" rx="24" ry="3"/><ellipse cx="395" cy="365" rx="29" ry="3"/>
+  </g>
+  <g stroke="#507bac" stroke-width="2">
+    <path d="M89 315q-78 14 22 17m270-16q114 5 25 13M198 351q55 9 118 1M340 343q48 1 61-4m-264 6h31"/>
+    <ellipse cx="103" cy="326" rx="21" ry="3"/><ellipse cx="410" cy="322" rx="17" ry="2.5"/>
+  </g>
+  <g stroke="#527cb5" stroke-width="3.1">
+    <use href="#drop" x="44" y="154"/><use href="#drop" x="60" y="229"/><use href="#drop" x="36" y="270"/>
+    <use href="#drop" x="83" y="94"/><use href="#drop" x="111" y="43"/><use href="#drop" x="132" y="88"/>
+    <use href="#drop" x="158" y="30"/><use href="#drop" x="214" y="42"/><use href="#drop" x="310" y="24"/>
+    <use href="#drop" x="379" y="45"/><use href="#drop" x="425" y="88"/><use href="#drop" x="468" y="131"/>
+    <use href="#drop" x="455" y="205"/><use href="#drop" x="438" y="248"/><use href="#drop" x="469" y="278"/>
+    <use href="#drop" x="407" y="221"/><use href="#drop" x="366" y="265"/><use href="#drop" x="108" y="248"/>
+    <use href="#drop" x="142" y="287"/><use href="#drop" x="174" y="234"/>
+    <use href="#splash" x="98" y="315"/><use href="#splash" x="403" y="310"/>
+    <path d="M71 179l-11 24m382-60-10 23m-75-95-6 12m32 148-9 19M169 78l-4 9M66 286l-4 9"/>
+  </g>
+  <use href="#star" x="110" y="157"/><use href="#star" x="407" y="130"/>
+  <use href="#star" x="142" y="212"/><use href="#star" x="355" y="209"/>
+  <ellipse cx="271" cy="331" rx="111" ry="7" fill="#97b9df" stroke="none"/>
+  <!-- A tilted canopy and the inside of the rim. -->
+  <g transform="rotate(-9 255 181)">
+    <path fill="#142c48" d="M251 69q-1-24 4-24t4 24"/>
+    <path fill="#e99124" d="M87 180Q250 46 423 180Q276 156 252 184Q154 157 87 180Z"/>
+    <path fill="#ffcd43" d="M84 183Q115 65 255 64Q385 64 426 183Q382 154 343 183Q302 154 255 183Q207 154 167 183Q129 154 84 183Z"/>
+    <path fill="#ffe286" d="M84 183Q115 65 255 64Q180 78 167 183Q129 154 84 183Z"/>
+    <path fill="#ffb524" d="M255 64Q385 64 426 183Q382 154 343 183Q338 90 255 64Z"/>
+    <path d="M255 64q-10 40 0 119M84 183v5m83-5v5m88-5v5m88-5v5m83-5v5"/>
+    <path d="M136 114q16-15 39-23m-54 39 5-6m75-12q9-14 24-24" stroke="#fff5bb" stroke-width="5"/>
+    <path d="M255 182v112" stroke-width="7"/>
+  </g>
+  <!-- The cat's curved tail, body and paws. -->
+  <path d="M302 317q47 13 53-16t-17-23q-11 4-4 15" stroke-width="15"/>
+  <path fill="#142c48" d="M227 255q-19 21-17 51q-20 4-13 20h119q11-12-7-19q-2-38-24-54Z"/>
+  <path fill="#fffcef" d="M237 262q15 19 36-4 17 26 11 66h-51q-10-24 4-62Z"/>
+  <path fill="#142c48" d="M200 230l1-41q1-8 7-4l24 20q22-6 45 0l25-20q5-4 6 4l1 41q6 42-54 42t-55-42Z"/>
+  <g stroke="none">
+    <path d="M208 199l2 16 11-5zm93 0-1 16-11-5z" fill="#f4a994"/>
+    <g fill="#fffcef"><ellipse cx="230" cy="232" rx="11" ry="13"/><ellipse cx="278" cy="232" rx="11" ry="13"/></g>
+    <g fill="#142c48"><ellipse cx="232" cy="229" rx="5" ry="8"/><ellipse cx="280" cy="229" rx="5" ry="8"/></g>
+    <path d="M249 241h10l-5 5Z" fill="#ffa892"/>
+    <ellipse cx="215" cy="246" rx="6" ry="3" fill="#ffac94"/><ellipse cx="292" cy="246" rx="6" ry="3" fill="#ffac94"/>
+  </g>
+  <g stroke-width="2">
+    <path d="M214 242l-31-5m32 12-30 6m111-13 30-6m-31 13 29 5"/>
+    <path d="M254 246q-1 7-8 4m8-4q1 7 8 4" stroke="#fffcef"/>
+  </g>
+  <path fill="#ffcd43" d="M215 262q41 12 79-1l1 11q-32 14-80 2Z"/>
+  <path d="M270 280l4 27q0 12-11 12t-10-11" stroke-width="7"/>
+  <path fill="#fffcef" d="M266 283q-15 12-5 19t17-7q5-17-12-12ZM219 327q2-19 17-14q11 4 7 14Z"/>
+</svg>

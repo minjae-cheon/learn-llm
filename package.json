@@ -1,0 +1,11 @@
+{
+  "name": "learn-llm",
+  "private": true,
+  "scripts": {
+    "build": "node site/build.mjs"
+  },
+  "devDependencies": {
+    "marked": "18.4.1",
+    "pretendard": "1.3.9"
+  }
+}
